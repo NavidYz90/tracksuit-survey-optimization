@@ -1,0 +1,222 @@
+Detailed Results:
+
+This file contains the detailed survey configurations and validation results for all models under the scenario where the qualifier-related effort is assumed to be negligible (q = 0).
+
+================================================================================
+Approach: Model 1: Greedy
+================================================================================
+
+Survey 1
+  Respondents assigned : 2406
+  Categories           : 17
+  Expected burden      : 466.50 sec
+  Category names       : Fertility or IVF service, Big and Tall Men's Clothing, Baby products, Self Tan (Female Only), Baby Feeding, Online Healthcare, Weight-loss, Car Finance, Accounting Services (Sole Traders), Nappies & wipes, Designer Women's Clothing, Car Rental, Funeral Services, Luxury Leather Bags/Accessories, Period Products, Dark Spirits, Men's Online Health Providers
+
+Survey 2
+  Respondents assigned : 754
+  Categories           : 14
+  Expected burden      : 474.33 sec
+  Category names       : Car Modifications, Baby and Child Products, Online Betting Services, Car & Motorhome Rentals, Craft Beer, Vocational Training, Shares, brokers, and trading apps/website, Fresh Coffee, Men's Clothing (Male Only), Recruitment, Buy Now Pay Later (Gimmie), Meal Kit Delivery Service, Women's Activewear (Female Only), Shares, funds, and term deposits
+
+Survey 3
+  Respondents assigned : 584
+  Categories           : 10
+  Expected burden      : 429.63 sec
+  Category names       : Buy Now Pay Later (Laybuy), Alcohol Free Beer, Pre-mixed alcoholic drinks/RTDs, White Spirits, Dog Food, Alcohol Free Drinks, Beddings, Natural Health Supplements, Skincare (Female Only), Camping Equipments
+
+Survey 4
+  Respondents assigned : 522
+  Categories           : 8
+  Expected burden      : 423.02 sec
+  Category names       : Free-from Baked Goods, Female Skincare, Skincare, Nutrition & Fitness Services, Real Estate Service, Female Clothing (Black Pepper), Children's Television, Outdoor Pursuits Apparel
+
+Survey 5
+  Respondents assigned : 437
+  Categories           : 7
+  Expected burden      : 436.57 sec
+  Category names       : Massage, beauty and Wellness Services, Umbrellas, Female Fashion, Blinds & Window Furnishings, Mental Performance Supplements, Prescription Eyewear, Furniture & Homeware
+
+Survey 6
+  Respondents assigned : 376
+  Categories           : 6
+  Expected burden      : 417.45 sec
+  Category names       : Floor Cleaning Appliances, Suncare, Peanut or Nut Butter, Outdoor Apparel, Indoor & Outdoor Cleaners, Kitchenware Retailers
+
+Survey 7
+  Respondents assigned : 333
+  Categories           : 6
+  Expected burden      : 458.80 sec
+  Category names       : Healthy Snacks, Mattresses, beds, and pillows, Sugar confectionery, Eco Products, Car Insurance, Breakfast or Health Foods
+
+Survey 8
+  Respondents assigned : 292
+  Categories           : 6
+  Expected burden      : 471.70 sec
+  Category names       : Chocolate confectionery, Fast Food, Coffee, Chocolate bars and blocks, Wealth Management, Chips, Crisps, Crackers
+
+Survey 9
+  Respondents assigned : 271
+  Categories           : 3
+  Expected burden      : 321.93 sec
+  Category names       : Health & Beauty Retailers, Chocolate, Healthy Beverages
+
+--------------------------------------------------------------------------------
+Total respondents used: 5975
+--------------------------------------------------------------------------------
+
+Validation Summary
+--------------------------------------------------------------------------------
+Success rate (all categories reached target): 0.960
+Mean simulated average respondent time      : 448.36 sec
+Max simulated average respondent time       : 454.53 sec
+--------------------------------------------------------------------------------
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+Approach: Model 2: Pure Metaheuristic (GA + SA Local Search)
+================================================================================
+GA weights -> respondents: 0.900, burden: 0.050, surveys: 0.050
+Best scalar fitness: 0.6648
+
+Survey 1
+  Respondents assigned : 2406
+  Categories           : 18
+  Expected burden      : 474.98 sec
+  Category names       : Fertility or IVF service, Big and Tall Men's Clothing, Baby products, Self Tan (Female Only), Baby Feeding, Online Healthcare, Weight-loss, Car Finance, Accounting Services (Sole Traders), Nappies & wipes, Designer Women's Clothing, Car Rental, Funeral Services, Luxury Leather Bags/Accessories, Period Products, Baby and Child Products, Meal Kit Delivery Service, Children's Television
+
+Survey 2
+  Respondents assigned : 762
+  Categories           : 14
+  Expected burden      : 452.07 sec
+  Category names       : Dark Spirits, Men's Online Health Providers, Car Modifications, Online Betting Services, Car & Motorhome Rentals, Craft Beer, Vocational Training, Shares, brokers, and trading apps/website, Fresh Coffee, Men's Clothing (Male Only), Recruitment, Buy Now Pay Later (Gimmie), Women's Activewear (Female Only), Alcohol Free Drinks
+
+Survey 3
+  Respondents assigned : 589
+  Categories           : 10
+  Expected burden      : 476.62 sec
+  Category names       : Shares, funds, and term deposits, Buy Now Pay Later (Laybuy), Alcohol Free Beer, Pre-mixed alcoholic drinks/RTDs, White Spirits, Dog Food, Beddings, Natural Health Supplements, Skincare (Female Only), Camping Equipments
+
+Survey 4
+  Respondents assigned : 522
+  Categories           : 9
+  Expected burden      : 479.37 sec
+  Category names       : Free-from Baked Goods, Female Skincare, Skincare, Nutrition & Fitness Services, Real Estate Service, Female Clothing (Black Pepper), Outdoor Pursuits Apparel, Blinds & Window Furnishings, Floor Cleaning Appliances
+
+Survey 5
+  Respondents assigned : 367
+  Categories           : 7
+  Expected burden      : 474.50 sec
+  Category names       : Peanut or Nut Butter, Outdoor Apparel, Indoor & Outdoor Cleaners, Kitchenware Retailers, Healthy Snacks, Mattresses, beds, and pillows, Sugar confectionery
+
+Survey 6
+  Respondents assigned : 437
+  Categories           : 7
+  Expected burden      : 472.12 sec
+  Category names       : Massage, beauty and Wellness Services, Umbrellas, Female Fashion, Mental Performance Supplements, Prescription Eyewear, Furniture & Homeware, Suncare
+
+Survey 7
+  Respondents assigned : 312
+  Categories           : 5
+  Expected burden      : 470.26 sec
+  Category names       : Eco Products, Car Insurance, Breakfast or Health Foods, Health & Beauty Retailers, Chocolate
+
+Survey 8
+  Respondents assigned : 292
+  Categories           : 6
+  Expected burden      : 471.70 sec
+  Category names       : Chocolate confectionery, Fast Food, Coffee, Chocolate bars and blocks, Wealth Management, Chips, Crisps, Crackers
+
+Survey 9
+  Respondents assigned : 260
+  Categories           : 1
+  Expected burden      : 128.30 sec
+  Category names       : Healthy Beverages
+
+--------------------------------------------------------------------------------
+Total respondents used: 5947
+--------------------------------------------------------------------------------
+
+Validation Summary
+--------------------------------------------------------------------------------
+Success rate (all categories reached target): 0.953
+Mean simulated average respondent time      : 456.70 sec
+Max simulated average respondent time       : 462.12 sec
+--------------------------------------------------------------------------------
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+================================================================================
+Model 3: Hybrid Greedy-Seeded Metaheuristic (Greedy + GA + SA Local Search)
+================================================================================
+GA weights -> respondents: 0.900, burden: 0.050, surveys: 0.050
+Best scalar fitness: 0.6627
+
+Survey 1
+  Respondents assigned : 2406
+  Categories           : 17
+  Expected burden      : 466.50 sec
+  Category names       : Fertility or IVF service, Big and Tall Men's Clothing, Baby products, Self Tan (Female Only), Baby Feeding, Online Healthcare, Weight-loss, Car Finance, Accounting Services (Sole Traders), Nappies & wipes, Designer Women's Clothing, Car Rental, Funeral Services, Luxury Leather Bags/Accessories, Period Products, Dark Spirits, Men's Online Health Providers
+
+Survey 2
+  Respondents assigned : 754
+  Categories           : 14
+  Expected burden      : 474.33 sec
+  Category names       : Car Modifications, Baby and Child Products, Online Betting Services, Car & Motorhome Rentals, Craft Beer, Vocational Training, Shares, brokers, and trading apps/website, Fresh Coffee, Men's Clothing (Male Only), Recruitment, Buy Now Pay Later (Gimmie), Meal Kit Delivery Service, Women's Activewear (Female Only), Shares, funds, and term deposits
+
+Survey 3
+  Respondents assigned : 584
+  Categories           : 11
+  Expected burden      : 478.99 sec
+  Category names       : Buy Now Pay Later (Laybuy), Alcohol Free Beer, Pre-mixed alcoholic drinks/RTDs, White Spirits, Dog Food, Alcohol Free Drinks, Beddings, Natural Health Supplements, Skincare (Female Only), Camping Equipments, Real Estate Service
+
+Survey 4
+  Respondents assigned : 522
+  Categories           : 8
+  Expected burden      : 461.56 sec
+  Category names       : Free-from Baked Goods, Female Skincare, Skincare, Nutrition & Fitness Services, Female Clothing (Black Pepper), Children's Television, Outdoor Pursuits Apparel, Massage, beauty and Wellness Services
+
+Survey 5
+  Respondents assigned : 367
+  Categories           : 7
+  Expected burden      : 474.50 sec
+  Category names       : Peanut or Nut Butter, Outdoor Apparel, Indoor & Outdoor Cleaners, Kitchenware Retailers, Healthy Snacks, Mattresses, beds, and pillows, Sugar confectionery
+
+Survey 6
+  Respondents assigned : 431
+  Categories           : 8
+  Expected burden      : 473.79 sec
+  Category names       : Umbrellas, Female Fashion, Blinds & Window Furnishings, Mental Performance Supplements, Prescription Eyewear, Furniture & Homeware, Floor Cleaning Appliances, Suncare
+
+Survey 7
+  Respondents assigned : 312
+  Categories           : 5
+  Expected burden      : 470.26 sec
+  Category names       : Eco Products, Car Insurance, Breakfast or Health Foods, Health & Beauty Retailers, Chocolate
+
+Survey 8
+  Respondents assigned : 292
+  Categories           : 6
+  Expected burden      : 471.70 sec
+  Category names       : Chocolate confectionery, Fast Food, Coffee, Chocolate bars and blocks, Wealth Management, Chips, Crisps, Crackers
+
+Survey 9
+  Respondents assigned : 260
+  Categories           : 1
+  Expected burden      : 128.30 sec
+  Category names       : Healthy Beverages
+
+--------------------------------------------------------------------------------
+Total respondents used: 5928
+--------------------------------------------------------------------------------
+
+Validation Summary
+--------------------------------------------------------------------------------
+Success rate (all categories reached target): 0.950
+Mean simulated average respondent time      : 454.92 sec
+Max simulated average respondent time       : 460.65 sec
+--------------------------------------------------------------------------------
